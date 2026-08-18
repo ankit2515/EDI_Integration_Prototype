@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\edi_integration_prototype.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:edi_integration_prototype.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\controllers\\dependentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:controllers\\dependentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\controllers\\coveragescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:controllers\\coveragescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\attributes\\validtierattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:attributes\\validtierattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\dtos\\tierchangerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:dtos\\tierchangerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\dtos\\coveragerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:dtos\\coveragerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\attributes\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:attributes\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\dtos\\terminateemployeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:dtos\\terminateemployeerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|c:\\dotnetcore_assessment\\edi_integration_prototype\\dtos\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{197FD494-8538-4301-AAA9-31CF29B6F0AF}|EDI_Integration_Prototype.csproj|solutionrelative:dtos\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EDI_Integration_Prototype",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\EDI_Integration_Prototype.csproj",
+              "RelativeDocumentMoniker": "EDI_Integration_Prototype.csproj",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\EDI_Integration_Prototype.csproj",
+              "RelativeToolTip": "EDI_Integration_Prototype.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-24T17:00:41.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependentsController.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\DependentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DependentsController.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\DependentsController.cs",
+              "RelativeToolTip": "Controllers\\DependentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T16:55:42.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoveragesController.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\CoveragesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoveragesController.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\CoveragesController.cs",
+              "RelativeToolTip": "Controllers\\CoveragesController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwHkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T16:49:45.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAiwKsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:56:47.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValidTierAttribute.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Attributes\\ValidTierAttribute.cs",
+              "RelativeDocumentMoniker": "Attributes\\ValidTierAttribute.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Attributes\\ValidTierAttribute.cs",
+              "RelativeToolTip": "Attributes\\ValidTierAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:25:00.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FutureDateAttribute.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Attributes\\FutureDateAttribute.cs",
+              "RelativeDocumentMoniker": "Attributes\\FutureDateAttribute.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\Attributes\\FutureDateAttribute.cs",
+              "RelativeToolTip": "Attributes\\FutureDateAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:24:49.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TierChangeRequest.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\TierChangeRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\TierChangeRequest.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\TierChangeRequest.cs",
+              "RelativeToolTip": "DTOs\\TierChangeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:21:07.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TerminateEmployeeRequest.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\TerminateEmployeeRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\TerminateEmployeeRequest.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\TerminateEmployeeRequest.cs",
+              "RelativeToolTip": "DTOs\\TerminateEmployeeRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:20:24.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoverageRequestDto.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\CoverageRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CoverageRequestDto.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\CoverageRequestDto.cs",
+              "RelativeToolTip": "DTOs\\CoverageRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:14:52.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeResponseDto.cs",
+              "DocumentMoniker": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\EmployeeResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmployeeResponseDto.cs",
+              "ToolTip": "C:\\DotnetCore_Assessment\\EDI_Integration_Prototype\\DTOs\\EmployeeResponseDto.cs",
+              "RelativeToolTip": "DTOs\\EmployeeResponseDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA0wCAAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:09:19.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 150,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

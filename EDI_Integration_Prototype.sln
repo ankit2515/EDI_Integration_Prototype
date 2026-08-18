@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDI_Integration_Prototype", "EDI_Integration_Prototype.csproj", "{197FD494-8538-4301-AAA9-31CF29B6F0AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{197FD494-8538-4301-AAA9-31CF29B6F0AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{197FD494-8538-4301-AAA9-31CF29B6F0AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{197FD494-8538-4301-AAA9-31CF29B6F0AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{197FD494-8538-4301-AAA9-31CF29B6F0AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0E92DA6-EF7E-4E82-BE75-B19755DC61FA}
+	EndGlobalSection
+EndGlobal

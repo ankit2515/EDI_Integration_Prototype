@@ -1,0 +1,6 @@
+@EDI_Integration_Prototype_HostAddress = http://localhost:5249
+
+GET {{EDI_Integration_Prototype_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
